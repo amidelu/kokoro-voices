@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kokoro-tts"
+version = "1.0.0"
+description = "Lightweight OpenAI-compatible Kokoro-82M ONNX TTS service optimized for CPU VPS deployment"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "kokoro-onnx>=0.4.9",
+    "onnxruntime>=1.20.0",
+    "soundfile>=0.12.1",
+    "numpy>=1.26.0",
+    "pydantic-settings>=2.6.0",
+    "httpx>=0.27.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

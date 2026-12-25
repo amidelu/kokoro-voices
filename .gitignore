@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+models/*.onnx
+models/*.bin
+models/*.part
+test_output/
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.opus
+*.pcm
+.DS_Store
+logs/
